@@ -1,7 +1,7 @@
 instead of running in the virtual machine, **you can run on the container which installed in the server**
 For example
-
-Name: Container
+```
+name: Container
 on: push
 
 jobs:
@@ -14,7 +14,7 @@ jobs:
      run: |
        node -v
        cat /etc/os-release
-
+```
 This is because the container require an object image
 
 
