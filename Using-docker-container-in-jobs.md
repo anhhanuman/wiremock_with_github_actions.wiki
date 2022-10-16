@@ -26,7 +26,7 @@ This is because the container require an object image
 
 **Note**: **using a container can take more time than using the steps directly in the virtual machine** ??? 
 
-<img width="1195" alt="image" src="https://user-images.githubusercontent.com/43400649/196023702-424fc0a8-ff9e-4b8c-9f02-dbd50a8b8180.png">
+
 
 
 You can use a **specific container** for **a specific step**. So you can run **multiple containers** in steps
