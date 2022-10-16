@@ -7,4 +7,8 @@ on: push
 jobs:
  node-docker:
   runs-on: ubuntu-latest
-  container
+  container:
+   image: node:13.5.0-alpine3.10
+
+This is because the container require an object image
+  
