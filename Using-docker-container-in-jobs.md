@@ -13,4 +13,4 @@ jobs:
 This is because the container require an object image
 
 
-**Note**: using a container can take more time than using the steps directly in the vertual 
+**Note**: **using a container can take more time than using the steps directly in the virtual machine** ??? 
