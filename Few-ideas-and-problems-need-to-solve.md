@@ -1,9 +1,10 @@
 https://github.com/orgs/community/discussions/25792
 Is it possible to checkout code before starting a service? #25792
 
-The question and answer above is for a known issue when using github actions service container e.g. wiremock service cannot mount the entire repository/wiremock-service folder/__files or mapping. The only thing it could do is the calling curl command to mount 1 single mock file which is not the acceptance 
+1. The question and answer above is for a known issue when using github actions service container e.g. wiremock service cannot mount the entire repository/wiremock-service folder/__files or mapping. The only thing it could do is the calling curl command to mount 1 single mock file which is not the acceptance 
 
 2. What you can do is about create a docker service and host in docker, then download it while the job is running 
+
 https://www.udemy.com/course/github-actions/learn/lecture/17590122#overview
 
 3. build the dockerfile, make sure the homedirectory is correct
