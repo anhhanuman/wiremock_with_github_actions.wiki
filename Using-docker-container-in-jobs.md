@@ -22,6 +22,8 @@ This is because the container require an object image
 
 **steps** run in the **container installed in the virtual machine**
 
+
+
 **cat** will print the operation system
 
 **Note**: **using a container can take more time than using the steps directly in the virtual machine** ??? 
