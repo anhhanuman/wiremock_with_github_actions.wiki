@@ -9,6 +9,11 @@ jobs:
   runs-on: ubuntu-latest
   container:
    image: node:13.5.0-alpine3.10
+  steps:
+   - name: log node version
+     run: |
+       node -v
+       cat /etc/os-release
 
 This is because the container require an object image
 
