@@ -19,3 +19,5 @@ This is because the container require an object image
 
 
 **Note**: **using a container can take more time than using the steps directly in the virtual machine** ??? 
+
+You can use a **specific container** for **a specific step** in the next lesson
