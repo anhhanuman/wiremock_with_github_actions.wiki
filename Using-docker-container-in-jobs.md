@@ -11,4 +11,6 @@ jobs:
    image: node:13.5.0-alpine3.10
 
 This is because the container require an object image
-  
+
+
+**Note**: using a container can take more time than using the steps directly in the vertual 
